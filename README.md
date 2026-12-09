@@ -1,4 +1,4 @@
-# Zara-Compiler-2026-GroupX
+# Zara-Compiler-2026-Group12
 
 A compiler for **Zara**, a small statically typed language, built for
 **CCS 3207 Compiler Construction (2026)**, BSc Computer Science, Year 3.
