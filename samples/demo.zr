@@ -1,0 +1,35 @@
+// demo.zr - valid Zara program covering Weeks 1-7
+func int fact(int n) {
+    if (n > 1) {
+        return n * fact(n - 1);
+    } else {
+        return 1;
+    }
+}
+
+func float half(float v) {
+    return v / 2.0;
+}
+
+func void show(int n) {
+    int tmp = n * 2;
+}
+
+int count = 5;
+float ratio = 2.5;
+string name = "Zara";
+array int nums[5];
+stack int st;
+
+for (int i = count; i > 0; i = i - 1) {
+    nums[i - 1] = fact(i);
+    push(st, i);
+}
+
+int total = 0;
+do {
+    total = total - pop(st);
+} while (empty(st) == 0);
+
+float h = half(ratio);
+show(total);

@@ -1,0 +1,15 @@
+int a = 5;
+int a = 6;               // duplicate declaration
+string s = "hi";
+int b = s * 2;           // bad operand types
+int c = undefinedVar;    // undeclared
+float f = 1.5;
+int d = f;               // float -> int
+int z = 10 / 0;          // division by zero
+func int g(int x) {
+    x = 1;
+}                        // missing return
+int e = g(1, 2);         // wrong argument count
+if (s) { a = 1; }        // condition not int
+array int arr[3];
+arr[1.5] = 2;            // index not int
